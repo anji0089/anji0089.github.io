@@ -19,7 +19,7 @@ Open `index.html` in a modern browser.
 6. Wait for GitHub Pages to publish the site. The URL will appear in the Pages section.
 
 ## Before publishing
-- Confirm the email address in `index.html`. The supplied profile listed `anji07.wgl@gamil.com`; it may contain a spelling typo, so verify it before going live.
+- Confirm the email address in `index.html`. The supplied profile listed `anji07.wgl@gmail.com`; it may contain a spelling typo, so verify it before going live.
 - Confirm the GitHub profile URL. This site uses `https://github.com/anji0089`.
 - Add actual repository, screenshot, report, demo and certificate URLs where the site currently labels them as placeholders.
 - The Google Fonts import is optional; the site has fallback fonts if the service is unavailable.
