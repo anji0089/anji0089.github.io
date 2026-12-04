@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="Anji Gajula — Cybersecurity project hub focused on security operations, threat detection and incident investigation.">
+  <title>Anji Gajula | Cybersecurity Project Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Anji Gajula home">
+        <span class="brand-mark">AG<span>.</span></span>
+        <span class="brand-name">ANJI GAJULA</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#learning">Learning</a>
+        <a href="#certifications">Credentials</a>
+        <a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span class="status-dot"></span> CYBERSECURITY · SECURITY OPERATIONS</div>
+            <p class="hero-kicker">Hello, I'm</p>
+            <h1>Anji <span>Gajula.</span></h1>
+            <h2>Exploring threats.<br><span>Investigating signals.</span></h2>
+            <p class="hero-intro">I build practical cybersecurity labs and investigate security activity through SIEM platforms, endpoint telemetry and threat intelligence.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Explore my projects <span>↘</span></a>
+              <a class="button button-ghost" href="https://github.com/anji0089" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            </div>
+            <div class="hero-meta">
+              <span><i class="tiny-line"></i> Open to entry-level security opportunities</span>
+              <span>Based in India</span>
+            </div>
+          </div>
+          <div class="hero-visual reveal" aria-label="Decorative security operations terminal">
+            <div class="visual-glow"></div>
+            <div class="terminal-card">
+              <div class="terminal-top">
+                <div class="window-dots"><i></i><i></i><i></i></div>
+                <span>analyst@workspace:~</span>
+                <span class="terminal-lock">⌑ SECURE SESSION</span>
+              </div>
+              <div class="terminal-body">
+                <p class="terminal-muted"># analyst workspace / activity</p>
+                <p><span class="prompt">$</span> whoami</p>
+                <p class="terminal-output">anji_gajula</p>
+                <p><span class="prompt">$</span> focus --areas</p>
+                <div class="terminal-tags">
+                  <span>SIEM ANALYSIS</span><span>THREAT DETECTION</span>
+                  <span>INCIDENT RESPONSE</span><span>IOC INVESTIGATION</span>
+                </div>
+                <p><span class="prompt">$</span> current_status</p>
+                <p class="terminal-output"><span class="status-dot"></span> Building. Testing. Investigating.<span class="cursor">_</span></p>
+                <div class="terminal-rule"></div>
+                <div class="terminal-foot"><span>LOCAL LAB ENVIRONMENT</span><span>SESSION ACTIVE</span></div>
+              </div>
+            </div>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="float-chip chip-top">01 <span>/ DETECT</span></div>
+            <div class="float-chip chip-bottom">02 <span>/ INVESTIGATE</span></div>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>PROJECTS FIRST, ALWAYS</span>
+        </div>
+      </section>
+
+      <section class="section-wrap about-section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / THE PERSON BEHIND THE LABS</p>
+          <h2>Curiosity is where<br><span>investigation begins.</span></h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="about-lead">I'm an aspiring cybersecurity professional focused on security operations, threat detection and incident investigation.</p>
+          <p>I enjoy turning theory into practical work: examining suspicious activity, following evidence across logs, understanding how attacks unfold and documenting what the data actually shows. Hands-on labs, cybersecurity challenges and personal projects are central to how I learn.</p>
+          <p>My current focus is strengthening my SOC investigation workflow, SIEM analysis and detection skills while exploring ways to make security monitoring more effective.</p>
+          <div class="focus-row">
+            <span>AREAS I ENJOY WORKING ON</span>
+            <div class="focus-tags"><b>Security monitoring</b><b>SIEM investigations</b><b>Threat intelligence</b><b>Windows telemetry</b><b>Network security</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap projects-section" id="projects">
+        <div class="section-heading project-heading reveal">
+          <div>
+            <p class="eyebrow">02 / WORKBENCH</p>
+            <h2>Projects & <span>investigations.</span></h2>
+          </div>
+          <p class="section-aside">A closer look at the environments I've built, the questions I've investigated and the evidence behind each outcome.</p>
+        </div>
+        <div class="project-toolbar reveal">
+          <span>SELECT A CASE FILE</span>
+          <span class="project-count">04 PROJECTS <i></i> HANDS-ON WORK</span>
+        </div>
+        <div class="project-grid">
+          <button class="project-card project-featured reveal" data-project="sentinel" aria-label="Open Microsoft Sentinel SOC Lab details">
+            <div class="card-topline"><span>CASE FILE / 001</span><span class="card-arrow">↗</span></div>
+            <div class="project-art art-sentinel">
+              <div class="art-grid"></div><div class="sentinel-ring"></div><div class="art-node node-a"></div><div class="art-node node-b"></div><div class="art-node node-c"></div>
+              <span class="art-label">TELEMETRY → DETECTION → RESPONSE</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-type">SOC MONITORING / DETECTION ENGINEERING</div>
+              <h3>Microsoft Sentinel<br>SOC Lab</h3>
+              <p>Built an endpoint monitoring workflow, developed custom analytics rules and investigated generated security alerts.</p>
+              <div class="project-metrics"><span><strong>07</strong> detection rules</span><span><strong>04</strong> investigation cases</span></div>
+              <div class="card-tags"><span>Microsoft Sentinel</span><span>KQL</span><span>Azure Arc</span></div>
+              <span class="open-case">OPEN PROJECT <b>↗</b></span>
+            </div>
+          </button>
+
+          <button class="project-card reveal" data-project="splunk" aria-label="Open Splunk cyberattack investigation details">
+            <div class="card-topline"><span>CASE FILE / 002</span><span class="card-arrow">↗</span></div>
+            <div class="project-art art-splunk">
+              <div class="log-lines"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="log-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <span class="art-label">MULTI-SOURCE LOG CORRELATION</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-type">SIEM / INCIDENT INVESTIGATION</div>
+              <h3>Investigating a Cyberattack with Splunk</h3>
+              <p>Correlated activity across multiple log sources to reconstruct a simulated company breach.</p>
+              <div class="project-metrics"><span><strong>61K+</strong> events</span><span><strong>13</strong> log sources</span></div>
+              <div class="card-tags"><span>Splunk</span><span>SPL</span><span>MITRE ATT&CK</span></div>
+              <span class="open-case">OPEN PROJECT <b>↗</b></span>
+            </div>
+          </button>
+
+          <button class="project-card reveal" data-project="phishing" aria-label="Open phishing email analysis project details">
+            <div class="card-topline"><span>CASE FILE / 003</span><span class="card-arrow">↗</span></div>
+            <div class="project-art art-phishing">
+              <div class="mail-window"><div class="mail-head"></div><div class="mail-row"></div><div class="mail-row short"></div><div class="mail-link"></div><div class="mail-alert">!</div></div>
+              <span class="art-label">EMAIL SECURITY INVESTIGATION</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-type">EMAIL SECURITY / IOC ANALYSIS</div>
+              <h3>Phishing Email Analysis & IOC Extraction</h3>
+              <p>Investigated suspicious emails, examined headers and extracted indicators to reach evidence-based verdicts.</p>
+              <div class="project-metrics"><span><strong>06</strong> emails investigated</span><span><strong>IOC</strong> extraction</span></div>
+              <div class="card-tags"><span>VirusTotal</span><span>CyberChef</span><span>Threat Intel</span></div>
+              <span class="open-case">OPEN PROJECT <b>↗</b></span>
+            </div>
+          </button>
+
+          <button class="project-card reveal" data-project="network" aria-label="Open Cisco Packet Tracer network lab details">
+            <div class="card-topline"><span>CASE FILE / 004</span><span class="card-arrow">↗</span></div>
+            <div class="project-art art-network">
+              <div class="network-lines"></div><div class="network-device device-router">R</div><div class="network-device device-switch">SW</div><div class="network-device device-pc pc-one">PC</div><div class="network-device device-pc pc-two">PC</div><div class="network-device device-pc pc-three">SRV</div>
+              <span class="art-label">SEGMENTATION / ACCESS CONTROL / LOGGING</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-type">NETWORK SECURITY / TROUBLESHOOTING</div>
+              <h3>Small Company Network Lab</h3>
+              <p>Designed a segmented company network with access controls, centralized logging and troubleshooting exercises.</p>
+              <div class="project-metrics"><span><strong>03</strong> VLAN groups</span><span><strong>03</strong> troubleshooting exercises</span></div>
+              <div class="card-tags"><span>Packet Tracer</span><span>VLANs</span><span>ACLs</span></div>
+              <span class="open-case">OPEN PROJECT <b>↗</b></span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <section class="section-wrap learning-section" id="learning">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / PRACTICE LOG</p>
+          <h2>Learning by <span>doing.</span></h2>
+        </div>
+        <div class="learning-panel reveal">
+          <div class="learning-number"><strong>150<span>+</span></strong><span>CYBERSECURITY ROOMS<br>& LABS COMPLETED</span></div>
+          <div class="learning-details">
+            <p class="learning-lead">Practical learning is a continuous part of my workflow.</p>
+            <p>I use guided rooms and hands-on challenges to reinforce concepts, practise investigation techniques and explore different areas of defensive security.</p>
+            <div class="learning-areas">
+              <span>SOC Fundamentals</span><span>Networking</span><span>Linux</span><span>Windows</span><span>Web Security</span><span>Digital Forensics</span><span>Threat Detection</span>
+            </div>
+            <div class="learning-links">
+              <a class="text-link" href="https://tryhackme.com/p/anji1609" target="_blank" rel="noopener noreferrer">VIEW TRYHACKME PROFILE ↗</a>
+              <span class="evidence-note">Selected write-ups and challenge screenshots: <b>to be added</b></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap credentials-section" id="certifications">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / FOUNDATIONS & DEVELOPMENT</p>
+          <h2>Credentials & <span>coursework.</span></h2>
+          <p class="section-aside">Structured learning that supports my practical work. Hands-on rooms and labs are listed separately above.</p>
+        </div>
+        <div class="credential-list">
+          <article class="credential reveal">
+            <div class="credential-index">01</div><div class="credential-main"><span class="credential-org">ISC2</span><h3>Certified in Cybersecurity (CC)</h3><p>Completed the examination and received a Pearson VUE pass confirmation.</p><div class="credential-topics">Security principles · Incident response · Access controls · Network security · Security operations</div></div><div class="credential-status"><span class="status-pill">EXAM PASSED</span><span class="placeholder-link">Evidence: Pearson VUE confirmation<br><small>Certificate / badge link to be added if available</small></span></div>
+          </article>
+          <article class="credential reveal">
+            <div class="credential-index">02</div><div class="credential-main"><span class="credential-org">FORTINET</span><h3>Certified Fundamentals (FCF) in Cybersecurity</h3><p>Completed to strengthen my understanding of cybersecurity fundamentals, common threats and essential security practices.</p><div class="credential-topics">Threat landscape · Malware & social engineering · Network & endpoint security · Application & cloud security · Cryptography & privacy</div></div><div class="credential-status"><span class="status-pill">COMPLETED</span><span class="placeholder-link">Certificate link <small>To be added</small></span></div>
+          </article>
+          <article class="credential reveal">
+            <div class="credential-index">03</div><div class="credential-main"><span class="credential-org">CISCO NETWORKING ACADEMY</span><h3>Junior Cybersecurity Analyst Career Path</h3><p>Completed to build foundational knowledge of network security, cyber threats and defensive security techniques.</p><div class="credential-topics">Network security · Windows & Linux · Endpoint protection · Access controls · Vulnerability assessment · Incident response</div></div><div class="credential-status"><span class="status-pill">COMPLETED</span><span class="placeholder-link">Certificate link <small>To be added</small></span></div>
+          </article>
+          <article class="credential reveal">
+            <div class="credential-index">04</div><div class="credential-main"><span class="credential-org">CISCO NETWORKING ACADEMY</span><h3>Cybersecurity Defence Analyst Career Path</h3><p>Completed to develop SOC-focused knowledge of SIEM analysis, incident investigation and threat hunting.</p><div class="credential-topics">SOC operations · Splunk & SPL · SIEM analysis · Incident triage · Threat hunting · MITRE ATT&CK · SOAR</div></div><div class="credential-status"><span class="status-pill">COMPLETED</span><span class="placeholder-link">Certificate / badge link <small>To be added</small></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-wrap contact-inner reveal">
+          <p class="eyebrow">05 / CONTACT</p>
+          <h2>Let's talk about<br><span>security and possibilities.</span></h2>
+          <p>I'm looking to begin my career in a SOC Analyst, Cybersecurity Analyst or Security Operations role. If you'd like to discuss my projects or an opportunity, feel free to reach out.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:anji07.wgl@gamil.com">Email me <span>↗</span></a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/anji-gajula-6b8712292/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+            <a class="button button-ghost" href="https://github.com/anji0089" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          </div>
+          <div class="contact-email">ANJI07.WGL@GAMIL.COM</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">AG<span>.</span></span><span class="brand-name">ANJI GAJULA</span></a>
+      <span>Built to document the work, not just list the skills.</span>
+      <span>© <span id="year"></span> ANJI GAJULA</span>
+    </footer>
+  </div>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <div class="modal-top"><span class="eyebrow" id="modalEyebrow">PROJECT / CASE FILE</span><button class="modal-close" id="modalClose" aria-label="Close project details">×</button></div>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+</body>
+</html>
