@@ -99,7 +99,6 @@ function openProject(key) {
       <section class="detail-block full"><h3>05 / SKILLS DEVELOPED</h3>${list(project.skills)}</section>
       <section class="detail-block"><h3>06 / OUTCOME</h3><p>${escapeHTML(project.outcome)}</p></section>
       <section class="detail-block"><h3>07 / REAL-WORLD RELEVANCE</h3><p>${escapeHTML(project.relevance)}</p></section>
-      <section class="detail-block full"><h3>08 / EVIDENCE & PROJECT MATERIALS</h3><div class="evidence-grid">${project.evidence.map(item => `<span class="evidence-item">${escapeHTML(item)}</span>`).join("")}</div><p class="modal-footnote">Evidence items are clearly marked as placeholders until the corresponding repository, screenshot, report or documentation link is added. No evidence URL has been invented.</p></section>
     </div>`;
   modal.classList.add("is-open");
   modal.querySelector(".modal-panel").scrollTop = 0;
