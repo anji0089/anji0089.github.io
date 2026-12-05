@@ -1,6 +1,6 @@
 # Anji Gajula — Cybersecurity Project Hub
 
-**Live site:** https://anji0089.github.io/PORTFOLIO/
+**Live site:** https://anji0089.github.io
 
 Portfolio of a 2026 B.Tech Cybersecurity graduate focused on security operations, threat detection and incident investigation. Currently looking for entry-level SOC Analyst, Cybersecurity Analyst or Security Operations roles.
 
