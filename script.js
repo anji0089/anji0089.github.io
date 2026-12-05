@@ -102,6 +102,7 @@ function openProject(key) {
       <section class="detail-block full"><h3>08 / EVIDENCE & PROJECT MATERIALS</h3><div class="evidence-grid">${project.evidence.map(item => `<span class="evidence-item">${escapeHTML(item)}</span>`).join("")}</div><p class="modal-footnote">Evidence items are clearly marked as placeholders until the corresponding repository, screenshot, report or documentation link is added. No evidence URL has been invented.</p></section>
     </div>`;
   modal.classList.add("is-open");
+  modal.querySelector(".modal-panel").scrollTop = 0;
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
   modalClose.focus();
